@@ -1,2 +1,17 @@
-# Tic_TAc_ToE_GAme
-An interactive Tic-Tac-Toe game built using HTML, CSS, and JavaScript, featuring a clean user interface and dynamic gameplay.
+# Tic-Tac-Toe Game
+
+An interactive Tic-Tac-Toe game developed using HTML, CSS, and JavaScript.
+
+## Features
+- Interactive gameplay
+- Win and draw detection
+- Restart functionality
+- Simple user interface
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## How to Run
+Download the project and open index.html in your browser.
